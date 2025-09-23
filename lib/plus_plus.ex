@@ -1,16 +1,8 @@
 defmodule PlusPlus do
   @moduledoc """
   Documentation for `PlusPlus`.
-  """
-
-  @doc """
-  Hello world.
-
-  ## Examples
-
-      iex> PlusPlus.hello()
-      :world
-
+  Demonstrating the concept CRC.
+  Construct, Reduce, and Convert.
   """
   def hello do
     :world
